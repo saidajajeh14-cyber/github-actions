@@ -28,7 +28,7 @@ public class OrderService {
         if (customerId == null || customerId.isBlank()) {
             throw new IllegalArgumentException("Customer id is required");
         }
-        if (quantity <= 0) {
+        if (quantity < 0) {
             throw new IllegalArgumentException("Quantity must be positive");
         }
         if (unitPrice <= 0) {
